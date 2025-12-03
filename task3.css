@@ -1,0 +1,28 @@
+body{
+    font-family: Arial,sans-serif;
+    width:100%;
+    margin:40px auto;
+    background-color: #f7f7f7;
+    padding:20px;
+    border-radius: 10px;
+}
+input,select,button{
+    width:100%;
+    padding:15px;
+    margin:9px 0;
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+button:hover {
+  background: #422fd2;
+}
+footer{
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background-color: #4b29a6;   
+   
+}
